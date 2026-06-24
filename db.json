@@ -1,0 +1,35 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "Buy milksss",
+      "time": "18:44"
+    },
+    {
+      "id": "2",
+      "text": "End the project",
+      "time": "18:44"
+    },
+    {
+      "id": "3",
+      "text": "Call mom",
+      "time": "18:44"
+    },
+    {
+      "id": "4",
+      "text": "Sleep 10 hrs",
+      "time": "18:44"
+    },
+    {
+      "text": "test",
+      "time": "13:22",
+      "id": "vJ9dJQOqsmI"
+    },
+    {
+      "text": "buy undertale ",
+      "time": "13:22",
+      "id": "floxmEUegmQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
